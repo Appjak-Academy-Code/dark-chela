@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Titan+One&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #D00000;
+  --color-brand-yellow: #FFCC00;
+  --color-brand-orange: #FF4500;
+  --color-brand-dark: #0A0A0A;
+  --color-brand-gray: #1F1F1F;
+
+  --font-display: 'Titan One', cursive;
+  --font-body: 'Nunito', sans-serif;
+}
+
+body {
+  background-color: var(--color-brand-dark);
+  color: white;
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--color-brand-yellow);
+}
